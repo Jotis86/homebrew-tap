@@ -20,6 +20,19 @@ Source: <https://github.com/Jotis86/naturgy_cli> · PyPI: <https://pypi.org/proj
 This is an unofficial client of an undocumented API. It is not affiliated with or endorsed by
 Naturgy, and you should use it only with your own account.
 
+## dgt
+
+A JSON CLI for Spanish traffic data: incidents, low-emission zones and routes. No API key needed.
+
+```bash
+brew install Jotis86/tap/dgt
+dgt viaje --ruta AP-9
+```
+
+Source: <https://github.com/Jotis86/dgt_cli> · PyPI: <https://pypi.org/project/dgt-cli/>
+
+Unofficial, not affiliated with the DGT.
+
 ## Other formulae
 
 `brew install Jotis86/tap/<formula>`, or `brew tap Jotis86/tap` once and then
