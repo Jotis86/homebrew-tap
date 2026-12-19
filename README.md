@@ -33,6 +33,21 @@ Source: <https://github.com/Jotis86/dgt_cli> · PyPI: <https://pypi.org/project/
 
 Unofficial, not affiliated with the DGT.
 
+## correos
+
+A read-only JSON CLI for Correos (Spain): parcel tracking, postcodes, post offices, Citypaq lockers
+and mailboxes, with change alerts for your parcels. No account or API key needed.
+
+```bash
+brew install Jotis86/tap/correos
+correos seguir PQ0TST0000000000000001X
+correos oficinas 36201 --abierta-ahora
+```
+
+Source: <https://github.com/Jotis86/correos-cli> · PyPI: <https://pypi.org/project/correos-cli/>
+
+Unofficial, not affiliated with Sociedad Estatal Correos y Telégrafos.
+
 ## Other formulae
 
 `brew install Jotis86/tap/<formula>`, or `brew tap Jotis86/tap` once and then
