@@ -3,8 +3,8 @@ class Correos < Formula
 
   desc "JSON CLI for Correos (Spain): parcel tracking, postcodes and post offices"
   homepage "https://github.com/Jotis86/correos-cli"
-  url "https://files.pythonhosted.org/packages/19/9e/75108939e85cc9bba931b64f4988022c956cdbc977695970cd4ff88f7f83/correos_cli-0.3.1.tar.gz"
-  sha256 "aba28a3c7c617fc81354be0fc3471811edd348743e421013c9437ca6baf17126"
+  url "https://files.pythonhosted.org/packages/d7/d5/b5d80ce9f55fba7eacc04c930cab763ad4cc6d61ed43aeb4857f9206e6a7/correos_cli-0.4.0.tar.gz"
+  sha256 "5d0a599d230cb1ee1375743240e48954c8a9e26aa1525e36035564d69135d8f8"
   license "MIT"
 
   depends_on "maturin" => :build
@@ -34,6 +34,11 @@ class Correos < Formula
   resource "h11" do
     url "https://files.pythonhosted.org/packages/01/ee/02a2c011bdab74c6fb3c75474d40b3052059d95df7e73351460c8588d963/h11-0.16.0.tar.gz"
     sha256 "4e35b956cf45792e4caa5885e69fba00bdbc6ffafbfa020300e549b208ee5ff1"
+  end
+
+  resource "holidays" do
+    url "https://files.pythonhosted.org/packages/cf/78/36a8a5913b8db1c61e6de5e804f224aef9913646749bc03dbcc8aba1898c/holidays-0.111.tar.gz"
+    sha256 "6e1708204b0abe0c919e6c71472f36abbcbb7aa2afbe895c31ecb041c2278b18"
   end
 
   resource "httpcore" do
@@ -76,6 +81,11 @@ class Correos < Formula
     sha256 "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c"
   end
 
+  resource "python-dateutil" do
+    url "https://files.pythonhosted.org/packages/18/39/b3927f3616f6223832f9b760e4208e8a7c7e1dea2b4d9ad7d32a5d214c3a/python_dateutil-4.0.0.tar.gz"
+    sha256 "d7295ff14fdc0f92f662100bfb6c551d160ca090f2939f1ec5b9794265c03f06"
+  end
+
   resource "rich" do
     url "https://files.pythonhosted.org/packages/c0/8f/0722ca900cc807c13a6a0c696dacf35430f72e0ec571c4275d2371fca3e9/rich-15.0.0.tar.gz"
     sha256 "edd07a4824c6b40189fb7ac9bc4c52536e9780fbbfbddf6f1e2502c31b068c36"
@@ -89,6 +99,11 @@ class Correos < Formula
   resource "typer" do
     url "https://files.pythonhosted.org/packages/a8/84/3551659d0d3d54c329b8ac35754c17e4e1270f59910c2c1e5a13f7366d29/typer-0.29.5.tar.gz"
     sha256 "10a9806f2b03a5579ab2ebce39c5daba9c268b61b1a3e485db040ea0e1342e68"
+  end
+
+  resource "tzdata" do
+    url "https://files.pythonhosted.org/packages/7a/29/6a1391d31cd00ff9e927215a224a880e1e84e826b64ba80a499e51c074d8/tzdata-2026.6.tar.gz"
+    sha256 "85d2cd9c09f81f0bb29db27759fc83af4f1e620efb814f8c5bf8b4cc4feece6d"
   end
 
   resource "typing-extensions" do
@@ -130,5 +145,7 @@ class Correos < Formula
     assert_match version.to_s, shell_output("#{bin}/correos --version")
     assert_match "seguir", shell_output("#{bin}/correos --help")
     assert_match "upu_s10", shell_output("#{bin}/correos validar RR123456785ES")
+    assert_match "\"aduana_mercancias\": true", shell_output("#{bin}/correos destino 35001")
+    assert_match "compdef", shell_output("#{bin}/correos completion zsh")
   end
 end
