@@ -7,6 +7,7 @@ class Dgt < Formula
   sha256 "6b8440bc054812eafe34debe82033f5112b99a4ff2b6ed22c9963f8af80ea023"
   license "MIT"
 
+  # Only needed to build from source: bottles ship pydantic-core already compiled.
   depends_on "maturin" => :build
   depends_on "rust" => :build
   depends_on "python@3.13"
