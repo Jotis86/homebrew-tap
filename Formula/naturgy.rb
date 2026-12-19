@@ -7,6 +7,14 @@ class Naturgy < Formula
   sha256 "3f4ac7a578d1fe59646537cc60771aca90008e55fe0a6a37e45c906ed5fb51d7"
   license "MIT"
 
+  bottle do
+    root_url "https://ghcr.io/v2/jotis86/tap"
+    rebuild 1
+    manifest_sha256 "62cbd916420c042b9aac0d783123ee94aefb6930bb1fd95a8a03949f6763ca37"
+    sha256 cellar: :any, arm64_tahoe:  "637cbd81a4d7b485139fb75f4e08e6b9cd745697cbb40ff244927179d40db2ca"
+    sha256 cellar: :any, x86_64_linux: "0dd4ed8cac62b29d8baf9c5ea1da83565948a64e828ee9ca85f6673745025a06"
+  end
+
   # Only needed to build from source: bottles ship pydantic-core already compiled.
   depends_on "maturin" => :build
   depends_on "rust" => :build
