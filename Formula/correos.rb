@@ -7,6 +7,13 @@ class Correos < Formula
   sha256 "5d0a599d230cb1ee1375743240e48954c8a9e26aa1525e36035564d69135d8f8"
   license "MIT"
 
+  bottle do
+    root_url "https://ghcr.io/v2/jotis86/tap"
+    manifest_sha256 "ae3490d0a250a5d535af83bc847f31ff04e63e907e5165a58d68d7489069f4e6"
+    sha256 cellar: :any, arm64_tahoe:  "dafbe300408f8175b951986abc692d008e54cd362af680807643c4c48a0bede4"
+    sha256 cellar: :any, x86_64_linux: "d1d8c6eb7f132921466e0e5ea076b3e4a2b23971c1f16b2862b7855e65379fe6"
+  end
+
   depends_on "maturin" => :build
   depends_on "rust" => :build
   depends_on "python@3.13"
