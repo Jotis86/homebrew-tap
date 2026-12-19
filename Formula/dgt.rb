@@ -7,6 +7,14 @@ class Dgt < Formula
   sha256 "6b8440bc054812eafe34debe82033f5112b99a4ff2b6ed22c9963f8af80ea023"
   license "MIT"
 
+  bottle do
+    root_url "https://ghcr.io/v2/jotis86/tap"
+    rebuild 1
+    manifest_sha256 "4abcd2f1786ba15949cc9fb6b1b589af5aba2bba8ce0b6591dbdd461eb032fd7"
+    sha256 cellar: :any, arm64_tahoe:  "907f836b6f4734dd8e4d82947a2ac5811a125ae7d08a144b80459d01245dfe4b"
+    sha256 cellar: :any, x86_64_linux: "a3715a3021e953611de8ee8f43a1c54cfd40f7330562a9311a0df2ca080cb39e"
+  end
+
   # Only needed to build from source: bottles ship pydantic-core already compiled.
   depends_on "maturin" => :build
   depends_on "rust" => :build
