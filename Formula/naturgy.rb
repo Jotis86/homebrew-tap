@@ -7,6 +7,7 @@ class Naturgy < Formula
   sha256 "3f4ac7a578d1fe59646537cc60771aca90008e55fe0a6a37e45c906ed5fb51d7"
   license "MIT"
 
+  # Only needed to build from source: bottles ship pydantic-core already compiled.
   depends_on "maturin" => :build
   depends_on "rust" => :build
   depends_on "python@3.13"
