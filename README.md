@@ -48,6 +48,23 @@ Source: <https://github.com/Jotis86/correos-cli> · PyPI: <https://pypi.org/proj
 
 Unofficial, not affiliated with Sociedad Estatal Correos y Telégrafos.
 
+## oposiciones
+
+A read-only JSON CLI for public-sector job openings in Spain, from the BOE and the PAG: search,
+deadlines, calendar and favourites. No account or API key needed.
+
+```bash
+brew install Jotis86/tap/oposiciones
+oposiciones nuevas
+oposiciones buscar administrativo --abiertas
+```
+
+The first run downloads the data and takes 1-2 minutes.
+
+Source: <https://github.com/Jotis86/oposiciones_cli> · PyPI: <https://pypi.org/project/oposiciones-cli/>
+
+Unofficial, not affiliated with the BOE or the Punto de Acceso General.
+
 ## Other formulae
 
 `brew install Jotis86/tap/<formula>`, or `brew tap Jotis86/tap` once and then
