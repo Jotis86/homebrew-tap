@@ -9,9 +9,8 @@ class Oposiciones < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/jotis86/tap"
-    manifest_sha256 "f4b004293e1eb9746bb2c11e12ea57b421b92c01334eca4356d3c8e2e9dd6cdf"
-    sha256 cellar: :any, arm64_tahoe:  "10555fd2a15bdcdb639856dbd475a2d37871960661b668c099ddaad210b5d67e"
-    sha256 cellar: :any, x86_64_linux: "5b671a4a9c5d0e415e701bc4461bfae5aa5324d4f673fe85a06c0d4feba2d65b"
+    manifest_sha256 "318e702d2ea4c8797386349b42c0a20e457a653a03f501c28c7de16120796983"
+    sha256 cellar: :any, x86_64_linux: "5d92f58ab03aeb8b41db402c1d356f029a37aaee1239b43e4dfe5d989a4c1203"
   end
 
   # Only needed to build from source: bottles ship pydantic-core already compiled.
