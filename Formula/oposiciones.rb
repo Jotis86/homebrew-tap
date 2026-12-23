@@ -3,8 +3,8 @@ class Oposiciones < Formula
 
   desc "JSON CLI for public-sector job openings in Spain (oposiciones)"
   homepage "https://github.com/Jotis86/oposiciones_cli"
-  url "https://files.pythonhosted.org/packages/5f/32/d7a7e90856794b4b707bc052e033967c1809581f5ed6e716bd75183b9d5c/oposiciones_cli-0.1.0.tar.gz"
-  sha256 "a2e73f23d6b8adc319098be0164b78c6efe4deb94201f50b1f8cfb60346afc9a"
+  url "https://files.pythonhosted.org/packages/8f/7d/06e28549fecb7c97d040d213ed3b8713e13bcef64a28313a4e58fec899b7/oposiciones_cli-0.2.0.tar.gz"
+  sha256 "9f74d8fe94a66073910a19a96e24ece2fb14eebc586b1c88d447b4c1293e42c5"
   license "MIT"
 
   bottle do
