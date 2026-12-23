@@ -7,6 +7,14 @@ class Oposiciones < Formula
   sha256 "9f74d8fe94a66073910a19a96e24ece2fb14eebc586b1c88d447b4c1293e42c5"
   license "MIT"
 
+  bottle do
+    root_url "https://ghcr.io/v2/jotis86/tap"
+    rebuild 1
+    manifest_sha256 "916e18109c3588674f09f4d16880f094fe656c35ec3157efd8ae04bdf1d32178"
+    sha256 cellar: :any, arm64_tahoe:  "aa863308a0d699330ce9cf50728f835764b4074dade361968378dc7d3418a846"
+    sha256 cellar: :any, x86_64_linux: "451c089d8a5071c13bc401e21470b25a670107b2d56d9b775e408f460fe802ad"
+  end
+
   # Only needed to build from source: bottles ship pydantic-core already compiled.
   depends_on "maturin" => :build
   depends_on "rust" => :build
